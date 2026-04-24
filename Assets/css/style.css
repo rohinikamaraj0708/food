@@ -1,0 +1,48 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:Manrope,sans-serif;
+}
+.navbar-nav .nav-link {
+  color: black;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: red;
+}
+.banner{
+    background-image: url(../images/hero\ image.png);
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.bold-red-border{
+   border: 4px solid red;
+}
+.custom-shadow{
+   box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+.custom-border{
+  border:2px solid red;
+}
+.icon-size{
+   width: 80px;   /* size reduce here */
+    height: auto;
+}
+
+/*index*/
+.but-ho{
+  background-color: red;
+}
+.but-ho:hover{
+  background-color: white!important;
+  color: red !important;
+}
+.but-hov:hover{
+  color: red !important;;
+}
+
+
+/*starter*/
